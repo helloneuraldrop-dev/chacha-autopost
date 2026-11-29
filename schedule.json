@@ -1,132 +1,145 @@
 [
- {
-  "id": "ep01-mehmaan",
-  "at": "2026-11-19T14:00:00.000Z",
-  "ist": "2026-11-19T19:30",
-  "type": "reel",
-  "caption": "Jab ghar pe achanak mehmaan aa jaaye aur Chacha ki kanjoosi jaag jaaye 😂\nAapke ghar mein kaun hai Chacha? 👇 Tag karo!\n\n#ChachaKanjoos #DesiComedy #HindiCartoon",
-  "firstComment": "Hisaab barabar? 😄",
-  "video": "media/ep01.mp4",
-  "cover": "media/ep01-cover.jpg",
-  "yt": {
-   "title": "Mehmaan aa gaye! 😱 Chacha Kanjoos Ep 1 #shorts"
+  {
+    "id": "ep01-mehmaan",
+    "at": "2026-11-19T14:00:00.000Z",
+    "ist": "2026-11-19T19:30",
+    "type": "reel",
+    "caption": "Jab ghar pe achanak mehmaan aa jaaye aur Chacha ki kanjoosi jaag jaaye 😂\nAapke ghar mein kaun hai Chacha? 👇 Tag karo!\n\n#ChachaKanjoos #DesiComedy #HindiCartoon",
+    "firstComment": "Hisaab barabar? 😄",
+    "video": "media/ep01.mp4",
+    "cover": "media/ep01-cover.jpg",
+    "yt": {
+      "title": "Mehmaan aa gaye! 😱 Chacha Kanjoos Ep 1 #shorts"
+    }
+  },
+  {
+    "id": "ep02-dhoop",
+    "at": "2026-11-20T14:00:00.000Z",
+    "ist": "2026-11-20T19:30",
+    "type": "reel",
+    "caption": "Jab sardi mein dhoop bhi padosi ki ho 🥶\nAapke mohalle mein bhi koi Sharma ji hai? 👇 Tag karo!\n\n#ChachaKanjoos #DesiComedy #HindiCartoon",
+    "firstComment": "Poori dhoop toh Moti le gaya 🐶☀️",
+    "video": "media/ep02.mp4",
+    "cover": "media/ep02-cover.jpg",
+    "yt": {
+      "title": "Dhoop bhi padosi ki! 🥶 Chacha Kanjoos Ep 2 #shorts"
+    }
+  },
+  {
+    "id": "ep03-chai",
+    "at": "2026-11-21T14:00:00.000Z",
+    "ist": "2026-11-21T19:30",
+    "type": "reel",
+    "caption": "Jab padosi mazaak mein mehmaan bhej de 😤\nAapke ghar mehmaan ko chai milti hai ya bill? 😂👇\n\n#ChachaKanjoos #DesiComedy #HindiCartoon",
+    "firstComment": "Sharma ji ka khaata ab kab clear hoga? 📒😂",
+    "video": "media/ep03.mp4",
+    "cover": "media/ep03-cover.jpg",
+    "yt": {
+      "title": "Chai ya coffee? Dono! 😤 Chacha Kanjoos Ep 3 #shorts"
+    }
+  },
+  {
+    "id": "ep04-shagun",
+    "at": "2026-11-22T14:00:00.000Z",
+    "ist": "2026-11-22T19:30",
+    "type": "reel",
+    "caption": "Shagun ka desi rule: 3 baar \"na\", 4th baar \"haan\" 💸\nAapke ghar shagun ke liye kitni baar 'na' bolte hain? 😂👇\n\n#ChachaKanjoos #DesiComedy #HindiCartoon",
+    "firstComment": "Golu ne toh Chacha ko unhi ka rule sikha diya 😂💸",
+    "video": "media/ep04.mp4",
+    "cover": "media/ep04-cover.jpg",
+    "yt": {
+      "title": "Chauthi baar toh poochh lete! 😭 Chacha Kanjoos Ep 4 #shorts"
+    }
+  },
+  {
+    "id": "ep05-taala",
+    "at": "2026-11-23T14:00:00.000Z",
+    "ist": "2026-11-23T19:30",
+    "type": "reel",
+    "caption": "Jab ghar mein mehmaan aane wale ho 🔒 Kanjoos Chacha ne fridge pe hi taala laga diya! 😂\nAapke ghar ka fridge bhi almari ban gaya hai? 👇\n\nKanjus Chacha ki ye desi comedy har middle class family ki kahani hai. Mehmaan comedy, kanjoos comedy aur Indian family comedy ek saath, Hindi cartoon mein.\nFunny cartoon video Hindi mein, nayi cartoon comedy video roz shaam 7:30 baje. Chacha Kanjoos ko follow karo 🙏",
+    "firstComment": "Fridge 2019 se band, par taala 2026 tak chalu 🔒😂",
+    "video": "media/ep05.mp4",
+    "cover": "media/ep05-cover.jpg",
+    "yt": {
+      "title": "Fridge pe taala?! 🔒 Chacha Kanjoos Ep 5 #shorts"
+    }
+  },
+  {
+    "id": "ep06-gta",
+    "at": "2026-11-24T14:00:00.000Z",
+    "ist": "2026-11-24T19:30",
+    "type": "reel",
+    "caption": "Jab bachcha ₹6,000 ka GTA 6 maange 🎮 Kanjoos Chacha ne ghar mein hi GTA bana diya! 😂\nAapke ghar mein GTA ka full form kya hai? 👇\n\nKanjus Chacha ki ye desi comedy har middle class family ki kahani hai. GTA 6 funny Hindi cartoon, kanjoos comedy aur Indian family comedy ek saath.\nFunny cartoon video Hindi mein, nayi cartoon comedy video roz shaam 7:30 baje. Chacha Kanjoos ko follow karo 🙏",
+    "firstComment": "Scooter gaya, jawaani gayi, par bijli ka bill bach gaya 💸😂",
+    "video": "media/ep06.mp4",
+    "cover": "media/ep06-cover.jpg",
+    "yt": {
+      "title": "Ghar mein hi GTA hai! 🎮😂 Chacha Kanjoos Ep 6 #shorts"
+    }
+  },
+  {
+    "id": "ep07-chuha",
+    "at": "2026-11-25T14:00:00.000Z",
+    "ist": "2026-11-25T19:30",
+    "type": "reel",
+    "caption": "Chuha ₹10 kha gaya, par Kanjoos Chacha ₹20 ka pinjra nahi laayenge 🐭 Teen free jugaad, teeno ulte pad gaye! 😂\nAapke ghar mein chuha aaye toh kya jugaad karte ho? 👇\n\nKanjus Chacha ki ye chuha comedy har middle class family ki kahani hai. Chuha wala cartoon, kanjoos comedy aur Indian family comedy ek saath, Hindi cartoon mein.\nChuha comedy video aur funny cartoon video Hindi mein, nayi cartoon comedy video roz shaam 7:30 baje. Chacha Kanjoos ko follow karo 🙏",
+    "firstComment": "Chuha bhi samajh gaya, is ghar mein sirf hisaab milta hai, khaana nahi 🐭😂",
+    "video": "media/ep07.mp4",
+    "cover": "media/ep07-cover.jpg",
+    "yt": {
+      "title": "Chuha vs Kanjoos Chacha! 🐭😂 Chacha Kanjoos Ep 7 #shorts"
+    }
+  },
+  {
+    "id": "ep08-phone",
+    "at": "2026-11-26T14:00:00.000Z",
+    "ist": "2026-11-26T19:30",
+    "type": "reel",
+    "caption": "Bachche ki phone ki lat ka ₹0 wala ilaaj 📱 Par raat 2 baje asli nasha kisko nikla? 😂\nAapke ghar mein sabse zyada phone kaun chalata hai? Tag karo 👇\n\nKanjus Chacha ki ye phone ki lat comedy har middle class family ki kahani hai. Phone ki lat kaise chhudayen, bacche ka phone kaise chhudayen, mobile ki lat comedy aur WiFi wali kanjoos comedy ek saath, Hindi cartoon mein.\nFunny cartoon video Hindi mein, nayi cartoon comedy video roz shaam 7:30 baje. Chacha Kanjoos ko follow karo 🙏",
+    "firstComment": "Sharma ji ka WiFi password: chacha_kanjoos_hai 🔑😂 Aapke padosi ka password kya hai?",
+    "video": "media/ep08.mp4",
+    "cover": "media/ep08-cover.jpg",
+    "yt": {
+      "title": "Phone ki lat ka FREE ilaaj! 📱😂 Chacha Kanjoos Ep 8 #shorts"
+    }
+  },
+  {
+    "id": "ep09-anniv",
+    "at": "2026-11-27T14:00:00.000Z",
+    "ist": "2026-11-27T19:30",
+    "type": "reel",
+    "caption": "25 saal mein 1 saari... wo bhi SALE wali 😤 Anniversary pe Chacha ne aisa kya bola ki Chachi maayke chal di? 😂\nAapke ghar mein jhagde mein kaun jeetta hai? Pati ya patni? 👇\n\nKanjus Chacha aur Chachi ki ye pati patni comedy har middle class ghar ki nok jhok hai. Husband wife comedy, miya biwi ki nok jhok, kanjoos pati comedy aur anniversary comedy ek saath, Hindi cartoon mein.\nFunny cartoon video Hindi mein, nayi cartoon comedy video roz shaam 7:30 baje. Chacha Kanjoos ko follow karo 🙏",
+    "firstComment": "Attaichi meri hai 😂 Har kanjoos pati ka sapna. Aapke ghar mein ye dialogue kisne bola tha? 👇",
+    "video": "media/ep09.mp4",
+    "cover": "media/ep09-cover.jpg",
+    "yt": {
+      "title": "25 saal mein 1 saari, wo bhi SALE wali! 😤😂 Pati Patni Comedy | Chacha Kanjoos Ep 9 #shorts"
+    }
+  },
+  {
+    "id": "ep10-lifafa",
+    "at": "2026-11-28T15:03:00.000Z",
+    "ist": "2026-11-28T15:03",
+    "type": "reel",
+    "caption": "Shaadi mein ₹101 ka lifafa? 😤 Stage pe Sharma ji ne lifafa khola aur Chacha ki poll khul gayi 😂\nAap shaadi mein kitne ka lifafa dete ho? 👇\n\nKanjus Chacha aur Chachi ki ye shaadi wali comedy har middle class ghar ki nok jhok hai. Shagun lifafa comedy, wedding season comedy, pati patni comedy aur kanjoos pati comedy ek saath, Hindi cartoon mein.\nFunny cartoon video Hindi mein, nayi cartoon comedy video roz shaam 7:30 baje. Chacha Kanjoos ko follow karo 🙏",
+    "firstComment": "Seal tak nahi todi 😂 Aapke ghar mein bhi koi lifafa recycle karta hai? 👇",
+    "video": "media/ep10.mp4",
+    "cover": "media/ep10-cover.jpg",
+    "yt": {
+      "title": "Shaadi mein ₹101 ka lifafa! 😤😂 Shagun Comedy | Chacha Kanjoos Ep 10 #shorts"
+    }
+  },
+  {
+    "id": "ep11-geyser",
+    "at": "2026-11-29T15:24:00.000Z",
+    "ist": "2026-11-29T20:54",
+    "type": "reel",
+    "caption": "Geyser band karke Chacha ne bill bachaya 🥶 Par Golu ne raaz khol diya 😂\nAapke ghar mein geyser kaun band karta hai? 👇\n\nKanjus Chacha aur Chachi ki sardi wali comedy har middle class ghar ki nok jhok hai. Geyser comedy, winter comedy, pati patni comedy aur kanjoos pati comedy ek saath, Hindi cartoon mein.\nFunny cartoon video Hindi mein, nayi cartoon comedy video roz shaam 7:30 baje. Chacha Kanjoos ko follow karo 🙏",
+    "firstComment": "Brahm muhurt ka geyser 😂 Aapke ghar ka bill kaun bachata hai? 👇",
+    "video": "media/ep11.mp4",
+    "cover": "media/ep11-cover.jpg",
+    "yt": {
+      "title": "Geyser band, thanda paani! 🥶😂 Winter Comedy | Chacha Kanjoos Ep 11 #shorts"
+    }
   }
- },
- {
-  "id": "ep02-dhoop",
-  "at": "2026-11-20T14:00:00.000Z",
-  "ist": "2026-11-20T19:30",
-  "type": "reel",
-  "caption": "Jab sardi mein dhoop bhi padosi ki ho 🥶\nAapke mohalle mein bhi koi Sharma ji hai? 👇 Tag karo!\n\n#ChachaKanjoos #DesiComedy #HindiCartoon",
-  "firstComment": "Poori dhoop toh Moti le gaya 🐶☀️",
-  "video": "media/ep02.mp4",
-  "cover": "media/ep02-cover.jpg",
-  "yt": {
-   "title": "Dhoop bhi padosi ki! 🥶 Chacha Kanjoos Ep 2 #shorts"
-  }
- },
- {
-  "id": "ep03-chai",
-  "at": "2026-11-21T14:00:00.000Z",
-  "ist": "2026-11-21T19:30",
-  "type": "reel",
-  "caption": "Jab padosi mazaak mein mehmaan bhej de 😤\nAapke ghar mehmaan ko chai milti hai ya bill? 😂👇\n\n#ChachaKanjoos #DesiComedy #HindiCartoon",
-  "firstComment": "Sharma ji ka khaata ab kab clear hoga? 📒😂",
-  "video": "media/ep03.mp4",
-  "cover": "media/ep03-cover.jpg",
-  "yt": {
-   "title": "Chai ya coffee? Dono! 😤 Chacha Kanjoos Ep 3 #shorts"
-  }
- },
- {
-  "id": "ep04-shagun",
-  "at": "2026-11-22T14:00:00.000Z",
-  "ist": "2026-11-22T19:30",
-  "type": "reel",
-  "caption": "Shagun ka desi rule: 3 baar \"na\", 4th baar \"haan\" 💸\nAapke ghar shagun ke liye kitni baar 'na' bolte hain? 😂👇\n\n#ChachaKanjoos #DesiComedy #HindiCartoon",
-  "firstComment": "Golu ne toh Chacha ko unhi ka rule sikha diya 😂💸",
-  "video": "media/ep04.mp4",
-  "cover": "media/ep04-cover.jpg",
-  "yt": {
-   "title": "Chauthi baar toh poochh lete! 😭 Chacha Kanjoos Ep 4 #shorts"
-  }
- },
- {
-  "id": "ep05-taala",
-  "at": "2026-11-23T14:00:00.000Z",
-  "ist": "2026-11-23T19:30",
-  "type": "reel",
-  "caption": "Jab ghar mein mehmaan aane wale ho 🔒 Kanjoos Chacha ne fridge pe hi taala laga diya! 😂\nAapke ghar ka fridge bhi almari ban gaya hai? 👇\n\nKanjus Chacha ki ye desi comedy har middle class family ki kahani hai. Mehmaan comedy, kanjoos comedy aur Indian family comedy ek saath, Hindi cartoon mein.\nFunny cartoon video Hindi mein, nayi cartoon comedy video roz shaam 7:30 baje. Chacha Kanjoos ko follow karo 🙏",
-  "firstComment": "Fridge 2019 se band, par taala 2026 tak chalu 🔒😂",
-  "video": "media/ep05.mp4",
-  "cover": "media/ep05-cover.jpg",
-  "yt": {
-   "title": "Fridge pe taala?! 🔒 Chacha Kanjoos Ep 5 #shorts"
-  }
- },
- {
-  "id": "ep06-gta",
-  "at": "2026-11-24T14:00:00.000Z",
-  "ist": "2026-11-24T19:30",
-  "type": "reel",
-  "caption": "Jab bachcha ₹6,000 ka GTA 6 maange 🎮 Kanjoos Chacha ne ghar mein hi GTA bana diya! 😂\nAapke ghar mein GTA ka full form kya hai? 👇\n\nKanjus Chacha ki ye desi comedy har middle class family ki kahani hai. GTA 6 funny Hindi cartoon, kanjoos comedy aur Indian family comedy ek saath.\nFunny cartoon video Hindi mein, nayi cartoon comedy video roz shaam 7:30 baje. Chacha Kanjoos ko follow karo 🙏",
-  "firstComment": "Scooter gaya, jawaani gayi, par bijli ka bill bach gaya 💸😂",
-  "video": "media/ep06.mp4",
-  "cover": "media/ep06-cover.jpg",
-  "yt": {
-   "title": "Ghar mein hi GTA hai! 🎮😂 Chacha Kanjoos Ep 6 #shorts"
-  }
- },
- {
-  "id": "ep07-chuha",
-  "at": "2026-11-25T14:00:00.000Z",
-  "ist": "2026-11-25T19:30",
-  "type": "reel",
-  "caption": "Chuha ₹10 kha gaya, par Kanjoos Chacha ₹20 ka pinjra nahi laayenge 🐭 Teen free jugaad, teeno ulte pad gaye! 😂\nAapke ghar mein chuha aaye toh kya jugaad karte ho? 👇\n\nKanjus Chacha ki ye chuha comedy har middle class family ki kahani hai. Chuha wala cartoon, kanjoos comedy aur Indian family comedy ek saath, Hindi cartoon mein.\nChuha comedy video aur funny cartoon video Hindi mein, nayi cartoon comedy video roz shaam 7:30 baje. Chacha Kanjoos ko follow karo 🙏",
-  "firstComment": "Chuha bhi samajh gaya, is ghar mein sirf hisaab milta hai, khaana nahi 🐭😂",
-  "video": "media/ep07.mp4",
-  "cover": "media/ep07-cover.jpg",
-  "yt": {
-   "title": "Chuha vs Kanjoos Chacha! 🐭😂 Chacha Kanjoos Ep 7 #shorts"
-  }
- },
- {
-  "id": "ep08-phone",
-  "at": "2026-11-26T14:00:00.000Z",
-  "ist": "2026-11-26T19:30",
-  "type": "reel",
-  "caption": "Bachche ki phone ki lat ka ₹0 wala ilaaj 📱 Par raat 2 baje asli nasha kisko nikla? 😂\nAapke ghar mein sabse zyada phone kaun chalata hai? Tag karo 👇\n\nKanjus Chacha ki ye phone ki lat comedy har middle class family ki kahani hai. Phone ki lat kaise chhudayen, bacche ka phone kaise chhudayen, mobile ki lat comedy aur WiFi wali kanjoos comedy ek saath, Hindi cartoon mein.\nFunny cartoon video Hindi mein, nayi cartoon comedy video roz shaam 7:30 baje. Chacha Kanjoos ko follow karo 🙏",
-  "firstComment": "Sharma ji ka WiFi password: chacha_kanjoos_hai 🔑😂 Aapke padosi ka password kya hai?",
-  "video": "media/ep08.mp4",
-  "cover": "media/ep08-cover.jpg",
-  "yt": {
-   "title": "Phone ki lat ka FREE ilaaj! 📱😂 Chacha Kanjoos Ep 8 #shorts"
-  }
- },
- {
-  "id": "ep09-anniv",
-  "at": "2026-11-27T14:00:00.000Z",
-  "ist": "2026-11-27T19:30",
-  "type": "reel",
-  "caption": "25 saal mein 1 saari... wo bhi SALE wali 😤 Anniversary pe Chacha ne aisa kya bola ki Chachi maayke chal di? 😂\nAapke ghar mein jhagde mein kaun jeetta hai? Pati ya patni? 👇\n\nKanjus Chacha aur Chachi ki ye pati patni comedy har middle class ghar ki nok jhok hai. Husband wife comedy, miya biwi ki nok jhok, kanjoos pati comedy aur anniversary comedy ek saath, Hindi cartoon mein.\nFunny cartoon video Hindi mein, nayi cartoon comedy video roz shaam 7:30 baje. Chacha Kanjoos ko follow karo 🙏",
-  "firstComment": "Attaichi meri hai 😂 Har kanjoos pati ka sapna. Aapke ghar mein ye dialogue kisne bola tha? 👇",
-  "video": "media/ep09.mp4",
-  "cover": "media/ep09-cover.jpg",
-  "yt": {
-   "title": "25 saal mein 1 saari, wo bhi SALE wali! 😤😂 Pati Patni Comedy | Chacha Kanjoos Ep 9 #shorts"
-  }
- },
- {
-  "id": "ep10-lifafa",
-  "at": "2026-11-28T15:03:00.000Z",
-  "ist": "2026-11-28T15:03",
-  "type": "reel",
-  "caption": "Shaadi mein ₹101 ka lifafa? 😤 Stage pe Sharma ji ne lifafa khola aur Chacha ki poll khul gayi 😂\nAap shaadi mein kitne ka lifafa dete ho? 👇\n\nKanjus Chacha aur Chachi ki ye shaadi wali comedy har middle class ghar ki nok jhok hai. Shagun lifafa comedy, wedding season comedy, pati patni comedy aur kanjoos pati comedy ek saath, Hindi cartoon mein.\nFunny cartoon video Hindi mein, nayi cartoon comedy video roz shaam 7:30 baje. Chacha Kanjoos ko follow karo 🙏",
-  "firstComment": "Seal tak nahi todi 😂 Aapke ghar mein bhi koi lifafa recycle karta hai? 👇",
-  "video": "media/ep10.mp4",
-  "cover": "media/ep10-cover.jpg",
-  "yt": {
-   "title": "Shaadi mein ₹101 ka lifafa! 😤😂 Shagun Comedy | Chacha Kanjoos Ep 10 #shorts"
-  }
- }
 ]
